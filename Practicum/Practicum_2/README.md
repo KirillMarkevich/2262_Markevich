@@ -9,6 +9,7 @@ departed_people = n - left_people
 print(departed_people, left_people)
 ```
 
+
 ### Задача 02-Сумма половин
 ```python
 s = input()
@@ -22,6 +23,7 @@ second_half = int(s[mid:])
 print(first_half + second_half)
 ```
 
+
 ### Задача 03-Жажда
 ```python
 n = int(input())
@@ -30,6 +32,7 @@ result = n / 3
 
 print(f"{result:.3f}")
 ```
+
 
 ### Задача 4 – Строка в рамке
 ```python
@@ -44,6 +47,7 @@ kop = total_kop % 100
 
 print(f"{rub} rub {kop} kop")
 ```
+
 
 ### Задача 05-Отчет
 ```python
@@ -64,6 +68,7 @@ total_cost = packs_to_buy * c
 print(total_cost)
 ```
 
+
 ### Задача 06-Подарки
 ```python
 import math
@@ -76,6 +81,7 @@ boxes_to_open = math.ceil(total_candies / k)
 
 print(boxes_to_open)
 ```
+
 
 ### Задача 07-Датчик пульса
 ```python
@@ -91,6 +97,7 @@ result = math.ceil(beats_per_minute)
 
 print(result)
 ```
+
 
 ### Задача 08-Точки на прямой
 ```python
@@ -108,6 +115,7 @@ else:
     print(last_integer - first_integer + 1)
 ```
 
+
 ### Задача 09-Буквы и цифры
 ```python
 s = input()
@@ -120,6 +128,7 @@ for char in s:
 
 print(digit_sum)
 ```
+
 
 ### Задача 10-Скобки в зазеркалье
 ```python
@@ -138,6 +147,7 @@ for char in reversed_s:
 print("".join(result))
 ```
 
+
 ### Задача 11-Разворот слов
 ```python
 words = input().split()
@@ -146,6 +156,7 @@ reversed_words = [word[::-1] for word in words]
 
 print(" ".join(reversed_words))
 ```
+
 
 ### Задача 12-Минимальные делители
 ```python
@@ -161,6 +172,7 @@ for num in numbers:
 
 print(*answers)
 ```
+
 
 ### Задача 13-Сумма делителей
 ```python
@@ -178,6 +190,7 @@ while d * d <= n:
 
 print(total_sum)
 ```
+
 
 ### Задача 14-Игра в пробке
 ```python
@@ -197,6 +210,7 @@ for _ in range(n):
 print(f"{masha_points}:{dasha_points}")
 ```
 
+
 ### Задача 15-Прибыль
 ```python
 n = int(input())
@@ -213,3 +227,4 @@ for _ in range(n):
 
 print(max_profit)
 ```
+

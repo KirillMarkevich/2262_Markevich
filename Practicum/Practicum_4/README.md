@@ -20,6 +20,7 @@ while count < n:
 print(current)
 ```
 
+
 ### Задача 02-Мама Дяди Федора
 ```python
 n = int(input())
